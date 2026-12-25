@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="NingT Goods — Independent digital tools and creative resources storefront.">
+  <title>NingT Goods | Digital Templates &amp; Creative Resources</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="store.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">NG</span>
+        <span>NingT Goods</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#catalog">Catalog</a></li>
+          <li><a href="#cart">Cart (<span id="nav-cart-count">0</span>)</a></li>
+          <li><a href="#newsletter">Newsletter</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="top" class="section hero">
+      <div class="container">
+        <span class="badge">NingT Goods Storefront</span>
+        <h1>Digital Templates &amp; Desk Essentials</h1>
+        <p class="lead">
+          Lightweight developer templates, note-taking packs, and desk prints curated by NingT Goods.
+        </p>
+      </div>
+    </section>
+
+    <section id="catalog" class="section" aria-labelledby="catalog-heading">
+      <div class="container">
+        <h2 id="catalog-heading">Featured Catalog</h2>
+        <div class="product-grid">
+          <article class="card product-card" data-product-id="ntg-tpl-101" data-product-price="12.00">
+            <h3>Minimal Notion Workspace Pack</h3>
+            <p class="product-desc">Clean project tracker, reading log, and weekly sprint templates ready to duplicate.</p>
+            <p class="product-price">$12.00</p>
+            <button type="button" class="btn btn-primary add-to-cart" data-id="ntg-tpl-101" data-title="Minimal Notion Workspace Pack" data-price="12.00">
+              Add to cart
+            </button>
+          </article>
+
+          <article class="card product-card" data-product-id="ntg-mat-102" data-product-price="19.00">
+            <h3>Grid Shortcut Desk Mat</h3>
+            <p class="product-desc">Soft-touch dark desk mat printed with clean terminal and Git workflow references.</p>
+            <p class="product-price">$19.00</p>
+            <button type="button" class="btn btn-primary add-to-cart" data-id="ntg-mat-102" data-title="Grid Shortcut Desk Mat" data-price="19.00">
+              Add to cart
+            </button>
+          </article>
+
+          <article class="card product-card" data-product-id="ntg-kit-103" data-product-price="29.00">
+            <h3>API Testing Starter Bundle</h3>
+            <p class="product-desc">Collection templates, environment presets, and documentation checklists for REST APIs.</p>
+            <p class="product-price">$29.00</p>
+            <button type="button" class="btn btn-primary add-to-cart" data-id="ntg-kit-103" data-title="API Testing Starter Bundle" data-price="29.00">
+              Add to cart
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cart" class="section" aria-labelledby="cart-heading">
+      <div class="container">
+        <div class="card panel">
+          <h2 id="cart-heading">Shopping Cart</h2>
+          <ul id="cart-items" class="cart-list">
+            <li class="cart-empty">Your cart is currently empty.</li>
+          </ul>
+          <div class="cart-footer">
+            <p class="cart-total">Total: <strong id="cart-total">$0.00</strong></p>
+            <button type="button" id="clear-cart" class="btn">Clear cart</button>
+          </div>
+          <p id="cart-status" class="status-msg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="newsletter" class="section" aria-labelledby="newsletter-heading">
+      <div class="container">
+        <div class="card panel">
+          <h2 id="newsletter-heading">Subscribe to NingT Goods</h2>
+          <p class="form-intro">Get notified when new digital kits and seasonal releases go live.</p>
+
+          <form id="newsletter-form" action="#newsletter" method="POST" aria-labelledby="newsletter-heading" novalidate>
+            <div class="field-group">
+              <label for="subscriber-name">Full name</label>
+              <input
+                type="text"
+                id="subscriber-name"
+                name="name"
+                autocomplete="name"
+                enterkeyhint="next"
+                maxlength="100"
+              >
+            </div>
+
+            <div class="field-group">
+              <label for="subscriber-email">Email address <span aria-hidden="true">*</span></label>
+              <input
+                type="email"
+                id="subscriber-email"
+                name="email"
+                inputmode="email"
+                autocomplete="email"
+                autocorrect="off"
+                autocapitalize="none"
+                spellcheck="false"
+                enterkeyhint="done"
+                aria-describedby="email-hint email-error"
+                required
+              >
+              <span id="email-hint" class="field-hint">We only send store announcements and release notes.</span>
+              <span id="email-error" class="field-error" role="alert"></span>
+            </div>
+
+            <button type="submit" id="subscribe-btn" class="btn btn-primary">Subscribe</button>
+            <p id="form-status" class="status-msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 NingT Goods &bull; Hosted on GitHub Pages</p>
+    </div>
+  </footer>
+
+  <!-- OMNISEND_SNIPPET_START -->
+  <!-- Paste Account C Omnisend JavaScript snippet right here before </body> -->
+  <!-- OMNISEND_SNIPPET_END -->
+</body>
+</html>
